@@ -1,0 +1,16 @@
+{
+  "name": "movie-recommendation-system",
+  "version": "1.0.0",
+  "description": "MERN + ML Movie Recommendation System",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "train-model": "cd ml && python3 train_model.py",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["movie", "recommendation", "mern", "ml", "pca", "knn"],
+  "author": "",
+  "license": "ISC"
+}
+
